@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>imjustnoob | Official Site</title>
+
+    <link rel="icon" type="image/png" href="justnoob.png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">imjustnoob</div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1>I Build Simple, Smart Digital Solutions</h1>
+        <p>I create websites to help your business grow.</p>
+
+        <button id="toggleBtn" class="btn">Learn More</button>
+        <a href="mailto:wanele.aimusic@gmail.com" class="btn contact-btn">
+    📧 Email Me
+</a>
+
+        <div id="services" class="services-container">
+            <h2>What I Do</h2>
+
+            <div class="service-item">
+                <h3>🌐 Vibe Coding & Web Design</h3>
+                <p>I'm a vibe coder who builds clean, simple websites for customers. I offer builds starting at <strong>$25</strong>.</p>
+            </div>
+
+            <div class="service-item">
+                <h3>🎮 CODM Diamond Grinding</h3>
+                <p>I help players unlock Diamond camo for <strong>$3 (R50)</strong> per weapon.</p>
+            </div>
+
+            <div class="service-item">
+                <h3>🤖 WhatsApp Automation</h3>
+                <p>I build simple bots for automated replies and customer support.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="about">
+        <h2>About Me</h2>
+        <div class="about-box">
+            <p>
+                Hi, I’m <strong>Wanele Gift Mhlongo</strong>, also known as <strong>imjustnoob</strong>.
+                I’m a Customer Support Specialist with a growing passion for technology and coding.
+            </p>
+
+            <p>
+                I have experience working in fast-paced environments like call centres, where I developed strong
+                communication, problem-solving, and customer service skills.
+            </p>
+
+            <p>
+                I’m also building my skills in tech. I’ve completed the <strong>FNB App Academy</strong> and an
+                IT-related certificate on Alison. Currently, I’m learning <strong>Python</strong> through FreeCodeCamp.
+            </p>
+
+            <p>
+                I use AI tools to improve my workflow and create solutions faster — from building websites
+                to automating simple tasks.
+            </p>
+
+            <p>
+                My goal is to grow in the tech space, improve my coding skills, and eventually build powerful,
+                useful digital products.
+            </p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 imjustnoob. All rights reserved.</p>
+</footer>
+
+<script>
+const btn = document.getElementById('toggleBtn');
+const services = document.getElementById('services');
+
+btn.addEventListener('click', () => {
+    services.classList.toggle('show');
+    btn.textContent = services.classList.contains('show') ? "Show Less" : "Learn More";
+});
+</script>
+
+</body>
+</html>
+
+
+
+
